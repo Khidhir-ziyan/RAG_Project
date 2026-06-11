@@ -1,0 +1,9 @@
+streamlit
+langchain-chroma
+langchain-community
+langchain-mistralai
+langchain-core
+pandas
+python-dotenv
+pypdf
+plotly

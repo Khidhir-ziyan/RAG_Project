@@ -1,0 +1,11 @@
+ID_Produk,Nama_Produk,Kategori,Harga_Beli,Harga_Jual,Stok_Gudang,Stok_Minimum,Pemasok,Status
+P001,Kopi Arabica 250gr,Minuman,30000,45000,120,20,PT Kopi Nusantara,Normal
+P002,Kopi Robusta 500gr,Minuman,40000,65000,85,15,PT Kopi Nusantara,Normal
+P003,Teh Hijau Premium,Minuman,20000,35000,45,25,CV Teh Sejahtera,Stok Rendah
+P004,Susu Oat 1L,Minuman,22000,32000,95,30,PT Susu PlantBased,Normal
+P005,Gula Aren 1kg,Bahan Pokok,18000,28000,200,50,PT Gula Organik,Normal
+P006,Madu Hutan 500gr,Bahan Pokok,55000,85000,30,10,CV Madu Asli,Stok Rendah
+P007,Cokelat Bubuk 250gr,Minuman,25000,40000,60,20,PT Cokelat Manis,Normal
+P008,Biskuit Oat 200gr,Snack,10000,18000,150,40,CV Snack Sehat,Normal
+P009,Granola 500gr,Snack,35000,55000,40,15,PT Granola Premium,Normal
+P010,Teh Tarik Instant,Minuman,8000,15000,300,100,PT Teh Instan,Normal

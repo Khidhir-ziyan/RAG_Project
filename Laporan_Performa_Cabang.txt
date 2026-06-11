@@ -1,0 +1,32 @@
+LAPORAN PERFORMA CABANG - Q1 2024
+===================================
+
+1. CABANG JAKARTA PUSAT
+   Total Penjualan: Rp 1.055.000
+   Jumlah Transaksi: 6
+   Rata-rata per Transaksi: Rp 175.833
+   Produk Terlaris: Kopi Arabica 250gr
+   Metode Pembayaran Dominan: Tunai (50%)
+   Catatan: Performa stabil, metode QRIS mulai meningkat.
+
+2. CABANG BANDUNG
+   Total Penjualan: Rp 996.000
+   Jumlah Transaksi: 6
+   Rata-rata per Transaksi: Rp 166.000
+   Produk Terlaris: Kopi Arabica 250gr
+   Metode Pembayaran Dominan: Transfer Bank (50%)
+   Catatan: Penjualan teh hijau cukup tinggi, perlu restock segera.
+
+3. CABANG SURABAYA
+   Total Penjualan: Rp 1.056.000
+   Jumlah Transaksi: 8
+   Rata-rata per Transaksi: Rp 132.000
+   Produk Terlaris: Biskuit Oat 200gr
+   Metode Pembayaran Dominan: QRIS (37.5%)
+   Catatan: Volume transaksi tertinggi, snack populer di kalangan anak muda.
+
+KESIMPULAN:
+- Total penjualan seluruh cabang: Rp 3.107.000
+- Cabang dengan pendapatan tertinggi: Surabaya
+- Cabang dengan rata-rata transaksi tertinggi: Jakarta Pusat
+- Rekomendasi: Tingkatkan stok produk snack di Surabaya dan stok teh hijau di Bandung.

@@ -1,0 +1,21 @@
+Tanggal,ID_Transaksi,ID_Produk,Nama_Produk,Kategori,Jumlah,Harga_Satuan,Total,Cabang,Metode_Pembayaran
+2024-01-05,TRX001,P001,Kopi Arabica 250gr,Minuman,3,45000,135000,Jakarta Pusat,Tunai
+2024-01-05,TRX002,P003,Teh Hijau Premium,Minuman,2,35000,70000,Jakarta Pusat,QRIS
+2024-01-06,TRX003,P002,Kopi Robusta 500gr,Minuman,1,65000,65000,Bandung,Transfer Bank
+2024-01-06,TRX004,P005,Gula Aren 1kg,Bahan Pokok,4,28000,112000,Bandung,Tunai
+2024-01-07,TRX005,P001,Kopi Arabica 250gr,Minuman,5,45000,225000,Surabaya,QRIS
+2024-01-07,TRX006,P004,Susu Oat 1L,Minuman,3,32000,96000,Surabaya,Kartu Debit
+2024-01-08,TRX007,P006,Madu Hutan 500gr,Bahan Pokok,2,85000,170000,Jakarta Pusat,Transfer Bank
+2024-01-08,TRX008,P001,Kopi Arabica 250gr,Minuman,2,45000,90000,Bandung,Tunai
+2024-01-09,TRX009,P007,Cokelat Bubuk 250gr,Minuman,4,40000,160000,Surabaya,QRIS
+2024-01-09,TRX010,P002,Kopi Robusta 500gr,Minuman,2,65000,130000,Jakarta Pusat,Tunai
+2024-01-10,TRX011,P003,Teh Hijau Premium,Minuman,6,35000,210000,Bandung,Transfer Bank
+2024-01-10,TRX012,P008,Biskuit Oat 200gr,Snack,10,18000,180000,Surabaya,Tunai
+2024-01-11,TRX013,P005,Gula Aren 1kg,Bahan Pokok,3,28000,84000,Jakarta Pusat,QRIS
+2024-01-11,TRX014,P001,Kopi Arabica 250gr,Minuman,4,45000,180000,Bandung,Tunai
+2024-01-12,TRX015,P009,Granola 500gr,Snack,2,55000,110000,Surabaya,Kartu Debit
+2024-01-12,TRX016,P004,Susu Oat 1L,Minuman,5,32000,160000,Jakarta Pusat,Transfer Bank
+2024-01-13,TRX017,P002,Kopi Robusta 500gr,Minuman,3,65000,195000,Bandung,QRIS
+2024-01-13,TRX018,P006,Madu Hutan 500gr,Bahan Pokok,1,85000,85000,Surabaya,Tunai
+2024-01-14,TRX019,P010,Teh Tarik Instant,Minuman,8,15000,120000,Jakarta Pusat,QRIS
+2024-01-14,TRX020,P001,Kopi Arabica 250gr,Minuman,6,45000,270000,Bandung,Transfer Bank
